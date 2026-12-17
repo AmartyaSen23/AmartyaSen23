@@ -11,6 +11,7 @@
 
 <br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00B4D8?style=for-the-badge&logo=githubpages&logoColor=white)](https://amartyasen23.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/amartya-sen)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/AmartyaSen23)
 
